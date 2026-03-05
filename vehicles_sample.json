@@ -1,0 +1,29 @@
+{
+  "vehicles": [
+    {
+      "vin": "LSFAL11A4PA157987",
+      "vin_pattern": "LSFAL11A",
+      "vehicle_name": "MAXUS DELIVER 9 RWD LUX",
+      "vehicle_year": "2023-2024",
+      "skus": [
+        "C00091604",
+        "C00121531",
+        "C00122541",
+        "C00051001",
+        "C00275713"
+      ]
+    },
+    {
+      "vin": "LSKG5GL16KA060062",
+      "vin_pattern": "LSKG5GL1",
+      "vehicle_name": "MAXUS T90 EV",
+      "vehicle_year": "2022-Present",
+      "skus": [
+        "B00003511",
+        "C00285681",
+        "6947-14",
+        "6945-6"
+      ]
+    }
+  ]
+}

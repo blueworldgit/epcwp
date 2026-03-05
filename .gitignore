@@ -1,0 +1,47 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+*.sql
+*.db
+*.sqlite
+*_backup_*.sql
+db_credentials.py
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+context.txt
+bugs.txt
+test_*.py
+temp_*.py
+
+# Keep these
+!vehicles_sample.json
+!README.md
+!PROJECT_DOCUMENTATION.md
